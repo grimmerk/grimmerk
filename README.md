@@ -15,7 +15,7 @@ Speaker at [FOSSASIA 2025](https://eventyay.com/e/4c0e0c27/session/9824) · [PyC
 #### Developer Tools
 
 1. **[CodeV](https://github.com/grimmerk/codev)**: macOS app — VS Code/Cursor project quick launcher, Claude Code session switcher (iTerm2, Ghostty, cmux), and AI assistant powered by Claude. [Mac App Store](https://apps.apple.com/us/app/switchv/id1663612397) · [GitHub releases](https://github.com/grimmerk/codev/releases/latest)
-2. [Visual Studio Code Back and Forward button](https://marketplace.visualstudio.com/items?itemName=grimmer.vscode-back-forward-button) — **78,000+ installs**
+2. [Visual Studio Code Back and Forward button](https://marketplace.visualstudio.com/items?itemName=grimmer.vscode-back-forward-button) — **80,000+ installs**
 3. [termtitle](https://pypi.org/project/termtitle/) — Python CLI to change macOS terminal title. PyPI, 26,000+ downloads
 
 #### Libraries
