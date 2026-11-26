@@ -12,25 +12,31 @@ Speaker at [FOSSASIA 2025](https://eventyay.com/e/4c0e0c27/session/9824) · [PyC
 
 ## Open-source projects
 
+#### Tools for AI coding agents
+
+1. **[matchapack](https://github.com/grimmerk/matchapack)** — `npm ci`, `npm install` and Yarn 1 with copy-on-write clones: ten git worktrees of a project, one per branch or per AI coding agent, take about the disk space of one, and every `node_modules` is the one plain npm or Yarn would build. macOS and Linux. [crates.io](https://crates.io/crates/matchapack)
+2. **[memsaga](https://github.com/grimmerk/memsaga)** — Version control and two-way sync for Claude Code's memory, skills and config: every change is a commit named after the Claude Code session it came from, in a git repository you own, and edits made on GitHub or another machine come back. [memsaga.grimmer.io](https://memsaga.grimmer.io) · [crates.io](https://crates.io/crates/memsaga)
+3. **[CodeV](https://github.com/grimmerk/codev)** — macOS app for Claude Code sessions and VS Code/Cursor projects ([more below](#featured-codev)). [Mac App Store](https://apps.apple.com/us/app/switchv/id1663612397) · [GitHub releases](https://github.com/grimmerk/codev/releases/latest)
+
 #### Developer Tools
 
-1. **[CodeV](https://github.com/grimmerk/codev)**: macOS app — VS Code/Cursor project quick launcher, Claude Code session switcher (iTerm2, Ghostty, cmux), and AI assistant powered by Claude. [Mac App Store](https://apps.apple.com/us/app/switchv/id1663612397) · [GitHub releases](https://github.com/grimmerk/codev/releases/latest)
-2. [Visual Studio Code Back and Forward button](https://marketplace.visualstudio.com/items?itemName=grimmer.vscode-back-forward-button) — **80,000+ installs**
-3. [termtitle](https://pypi.org/project/termtitle/) — Python CLI to change macOS terminal title. PyPI, 26,000+ downloads
+4. [Visual Studio Code Back and Forward button](https://marketplace.visualstudio.com/items?itemName=grimmer.vscode-back-forward-button) — **80,000+ installs**
+5. [termtitle](https://pypi.org/project/termtitle/) — Python CLI to change macOS terminal title. PyPI, 26,000+ downloads
 
 #### Libraries
 
-4. [d4c-queue](https://www.npmjs.com/package/d4c-queue) — TypeScript in-memory task queue. Sync/async, decorators, throttle, concurrency. 100% test coverage. 15,000+ downloads
-5. [@d4c/numjs](https://www.npmjs.com/package/@d4c/numjs) — NumPy-like TypeScript lib for browser/Node.js. 20,000+ downloads
+6. [@firefliesai/schema-forge](https://github.com/firefliesai/schema-forge) — TypeScript classes to JSON Schema, with OpenAI, Anthropic and Google Gemini function calling (tool) formats. Created in the Fireflies.ai org
+7. [d4c-queue](https://www.npmjs.com/package/d4c-queue) — TypeScript in-memory task queue. Sync/async, decorators, throttle, concurrency. 100% test coverage. 15,000+ downloads
+8. [@d4c/numjs](https://www.npmjs.com/package/@d4c/numjs) — NumPy-like TypeScript lib for browser/Node.js. 20,000+ downloads
 
 #### Medical Imaging
 
-6. [Medical DICOM Image Viewer](https://chrome.google.com/webstore/detail/dicom-image-viewer/ehppmcooahfnlfhhcflpkcjmonkoindc) — Chrome extension + [Web version](https://grimmer.io/dicom-web-viewer/), 3,000+ users. Built with Pyodide (Python in browser) + React. [source](https://github.com/grimmerk/embedded-pydicom-react-viewer)
+9. [Medical DICOM Image Viewer](https://chrome.google.com/webstore/detail/dicom-image-viewer/ehppmcooahfnlfhhcflpkcjmonkoindc) — Chrome extension + [Web version](https://grimmer.io/dicom-web-viewer/), 3,000+ users. Built with Pyodide (Python in browser) + React. [source](https://github.com/grimmerk/embedded-pydicom-react-viewer)
 
 #### Chrome Extensions
 
-7. [GitHub inline code color editor](https://chrome.google.com/webstore/detail/github-inline-code-color/ancifpojcglbcoilgkpeiphjenigogmb)
-8. [Gmail pagination slider](https://chrome.google.com/webstore/detail/gmail-pagination-slider/bcjhpmecgoejigiojamklcbfnfnfgnal)
+10. [GitHub inline code color editor](https://chrome.google.com/webstore/detail/github-inline-code-color/ancifpojcglbcoilgkpeiphjenigogmb)
+11. [Gmail pagination slider](https://chrome.google.com/webstore/detail/gmail-pagination-slider/bcjhpmecgoejigiojamklcbfnfnfgnal)
 
 <details>
 <summary><strong>Other notable projects</strong> — AI/ML, full-stack, mobile</summary>
@@ -49,3 +55,10 @@ Speaker at [FOSSASIA 2025](https://eventyay.com/e/4c0e0c27/session/9824) · [PyC
 3. **PyConTW 2021**: Use Pyodide to run Python in browsers — rendering medical DICOM files. [slide](https://slides.com/grimmer/intro_pyodide_medical_dicom_viewer/) · [mandarin video](https://www.youtube.com/watch?v=Wk6sePJb26o)
 4. **COSCUP 2021**: Synchronization & concurrency in JavaScript — introducing [d4c-queue](https://www.npmjs.com/package/d4c-queue). [slide](https://slides.com/grimmer/intro_js_ts_task_queuelib_d4c/fullscreen) · [mandarin video](https://www.youtube.com/watch?v=_wxSAEts35w)
 
+## Featured: CodeV
+
+<table><tr>
+<td width="96"><a href="https://github.com/grimmerk/codev"><img src="assets/codev-icon.png" width="80" alt="CodeV app icon"></a></td>
+<td><strong><a href="https://github.com/grimmerk/codev">CodeV</a></strong> — a macOS app for Claude Code sessions: list, search and resume every session, see which ones are working, idle or waiting for you, and jump to the terminal each one runs in (iTerm2, Terminal, Ghostty, cmux or VS Code). It also switches VS Code and Cursor projects and has a built-in terminal.<br><br>
+<a href="https://github.com/grimmerk/codev/releases/latest">Download</a> · <a href="https://apps.apple.com/us/app/switchv/id1663612397">Mac App Store</a> (without sessions) · <a href="https://www.youtube.com/watch?v=o5Y29yEV6BA">FOSSASIA 2025 talk</a></td>
+</tr></table>
