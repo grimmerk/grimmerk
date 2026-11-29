@@ -16,7 +16,7 @@ Speaker at Claude Code Workshop Taipei 2026 · Fukuoka Claude Meetup 2026 · [FO
 
 1. **[matchapack](https://github.com/grimmerk/matchapack)** — `npm ci`, `npm install` and Yarn 1 with copy-on-write clones: ten git worktrees of a project, one per branch or per AI coding agent, take about the disk space of one, and every `node_modules` is the one plain npm or Yarn would build. macOS and Linux. [crates.io](https://crates.io/crates/matchapack)
 2. **[memsaga](https://github.com/grimmerk/memsaga)** — Version control and two-way sync for Claude Code's memory, skills and config: every change is a commit named after the Claude Code session it came from, in a git repository you own, and edits made on GitHub or another machine come back. [memsaga.grimmer.io](https://memsaga.grimmer.io) · [crates.io](https://crates.io/crates/memsaga)
-3. **[CodeV](https://github.com/grimmerk/codev)** — macOS app for Claude Code sessions and VS Code/Cursor projects ([more below](#featured-codev)). [Mac App Store](https://apps.apple.com/us/app/switchv/id1663612397) · [GitHub releases](https://github.com/grimmerk/codev/releases/latest)
+3. **[CodeV](https://github.com/grimmerk/codev)** — macOS app for Claude Code sessions and VS Code/Cursor projects ([more below](#featured)). [Mac App Store](https://apps.apple.com/us/app/switchv/id1663612397) · [GitHub releases](https://github.com/grimmerk/codev/releases/latest)
 
 #### Developer Tools
 
@@ -59,10 +59,13 @@ All slides: [slides.grimmer.io](https://slides.grimmer.io/)
 5. **PyConTW 2021**: Use Pyodide to run Python in browsers — rendering medical DICOM files. [slide](https://slides.com/grimmer/intro_pyodide_medical_dicom_viewer/) · [mandarin video](https://www.youtube.com/watch?v=Wk6sePJb26o)
 6. **COSCUP 2021**: Synchronization & concurrency in JavaScript — introducing [d4c-queue](https://www.npmjs.com/package/d4c-queue). [slide](https://slides.com/grimmer/intro_js_ts_task_queuelib_d4c/fullscreen) · [mandarin video](https://www.youtube.com/watch?v=_wxSAEts35w)
 
-## Featured: CodeV
+## Featured
 
 <table><tr>
-<td width="96"><a href="https://github.com/grimmerk/codev"><img src="assets/codev-icon.png" width="80" alt="CodeV app icon"></a></td>
-<td><strong><a href="https://github.com/grimmerk/codev">CodeV</a></strong> — a macOS app for Claude Code sessions: list, search and resume every session, see which ones are working, idle or waiting for you, and jump to the terminal each one runs in (iTerm2, Terminal, Ghostty, cmux or VS Code). It also switches VS Code and Cursor projects and has a built-in terminal.<br><br>
+<td width="50%" valign="top"><a href="https://github.com/grimmerk/matchapack"><img src="assets/matchapack-icon.png" width="80" alt="matchapack icon: a matcha cake for the shared store, small blocks cloned from it"></a><br>
+<strong><a href="https://github.com/grimmerk/matchapack">matchapack</a></strong> — copy-on-write <code>node_modules</code> for npm and Yarn 1: ten git worktrees of a project take about the disk space of one, and every <code>node_modules</code> is the one plain npm or Yarn would build.<br><br>
+<a href="https://github.com/grimmerk/matchapack#install">Install</a> · <a href="https://crates.io/crates/matchapack">crates.io</a></td>
+<td width="50%" valign="top"><a href="https://github.com/grimmerk/codev"><img src="assets/codev-icon.png" width="80" alt="CodeV app icon"></a><br>
+<strong><a href="https://github.com/grimmerk/codev">CodeV</a></strong> — a macOS app for Claude Code sessions: list, search and resume every session, see which ones are working, idle or waiting for you, and jump to the terminal each one runs in. It also switches VS Code and Cursor projects.<br><br>
 <a href="https://github.com/grimmerk/codev/releases/latest">Download</a> · <a href="https://apps.apple.com/us/app/switchv/id1663612397">Mac App Store</a> (without sessions) · <a href="https://www.youtube.com/watch?v=o5Y29yEV6BA">FOSSASIA 2025 talk</a></td>
 </tr></table>
