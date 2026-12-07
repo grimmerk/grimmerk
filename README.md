@@ -54,10 +54,10 @@ All slides: [slides.grimmer.io](https://slides.grimmer.io/)
 
 1. **Fukuoka | Claude Meetup** (Japan, Nov 29, 2026): Letting Claude clean up its memory without fear (memsaga) — [slide](https://slides.grimmer.io/s/memsaga-fukuoka) (日本語 / English)
 2. **Claude Code Workshop** (Taipei, Nov 26, 2026): Git history for CLAUDE.md, memory and skills (memsaga) — [slide](https://slides.grimmer.io/s/memsaga-taipei-2026-11)
-3. **FOSSASIA Summit 2025** (Bangkok): [CodeV: Streamlining Developer Workflow with an Open Source VS Code Launcher](https://eventyay.com/e/4c0e0c27/session/9824) — [slide](https://slides.com/grimmer/fossasia-2025-switchv-streamlining-developer-workflow-with-an-open-source-vs-code-launcher) · [video](https://www.youtube.com/watch?v=o5Y29yEV6BA)
-4. **PyCon APAC 2021** (Thailand): Use Pyodide to run Python in browsers — rendering medical DICOM files. [slide](https://slides.com/grimmer/pyconapac_pyodide_dicom_viewer) · [video](https://youtu.be/kd4C6KNbHT4)
-5. **PyConTW 2021**: Use Pyodide to run Python in browsers — rendering medical DICOM files. [slide](https://slides.com/grimmer/intro_pyodide_medical_dicom_viewer/) · [mandarin video](https://www.youtube.com/watch?v=Wk6sePJb26o)
-6. **COSCUP 2021**: Synchronization & concurrency in JavaScript — introducing [d4c-queue](https://www.npmjs.com/package/d4c-queue). [slide](https://slides.com/grimmer/intro_js_ts_task_queuelib_d4c/fullscreen) · [mandarin video](https://www.youtube.com/watch?v=_wxSAEts35w)
+3. **FOSSASIA Summit 2025** (Bangkok): [CodeV: Streamlining Developer Workflow with an Open Source VS Code Launcher](https://eventyay.com/e/4c0e0c27/session/9824) — [slide](https://slides.grimmer.io/s/switchv-fossasia-2025) · [video](https://www.youtube.com/watch?v=o5Y29yEV6BA)
+4. **PyCon APAC 2021** (Thailand): Use Pyodide to run Python in browsers — rendering medical DICOM files. [slide](https://slides.grimmer.io/s/pyodide-dicom-pyconapac-2021) · [video](https://youtu.be/kd4C6KNbHT4)
+5. **PyConTW 2021**: Use Pyodide to run Python in browsers — rendering medical DICOM files. [slide](https://slides.grimmer.io/s/pyodide-dicom-pycontw-2021) · [mandarin video](https://www.youtube.com/watch?v=Wk6sePJb26o)
+6. **COSCUP 2021**: Synchronization & concurrency in JavaScript — introducing [d4c-queue](https://www.npmjs.com/package/d4c-queue). [slide](https://slides.grimmer.io/s/d4c-queue-coscup-2021) · [mandarin video](https://www.youtube.com/watch?v=_wxSAEts35w)
 
 ## Featured
 
